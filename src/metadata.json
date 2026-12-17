@@ -4,6 +4,8 @@
   "uuid": "themescriptrunner@adilhanney.com",
   "url": "https://github.com/adil192/themescriptrunner",
   "settings-schema": "org.gnome.shell.extensions.themescriptrunner",
+  "version-name": "1.0.0",
+  "version": 1,
   "shell-version": [
     "50",
     "51"
